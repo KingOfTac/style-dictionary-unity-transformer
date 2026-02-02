@@ -1,0 +1,96 @@
+{
+  "color": {
+    "primary": {
+      "$value": "#3366FF",
+      "$type": "color"
+    },
+    "secondary": {
+      "$value": "#FF6633",
+      "$type": "color"
+    },
+    "text": {
+      "$value": "rgba(0, 0, 0, 0.87)",
+      "$type": "color"
+    },
+    "background": {
+      "$value": "{color.primary}",
+      "$type": "color",
+      "$description": "Uses primary color as reference"
+    }
+  },
+  "spacing": {
+    "xs": {
+      "$value": "4px",
+      "$type": "dimension"
+    },
+    "sm": {
+      "$value": "8px",
+      "$type": "dimension"
+    },
+    "md": {
+      "$value": "16px",
+      "$type": "dimension"
+    },
+    "lg": {
+      "$value": "24px",
+      "$type": "dimension"
+    },
+    "xl": {
+      "$value": "32px",
+      "$type": "dimension"
+    }
+  },
+  "fontSize": {
+    "sm": {
+      "$value": "12px",
+      "$type": "fontSize"
+    },
+    "md": {
+      "$value": "14px",
+      "$type": "fontSize"
+    },
+    "lg": {
+      "$value": "18px",
+      "$type": "fontSize"
+    },
+    "xl": {
+      "$value": "24px",
+      "$type": "fontSize"
+    }
+  },
+  "borderRadius": {
+    "sm": {
+      "$value": "4px",
+      "$type": "borderRadius"
+    },
+    "md": {
+      "$value": "8px",
+      "$type": "borderRadius"
+    },
+    "lg": {
+      "$value": "16px",
+      "$type": "borderRadius"
+    }
+  },
+  "shadow": {
+    "card": {
+      "$value": {
+        "offsetX": "0px",
+        "offsetY": "2px",
+        "blur": "4px",
+        "color": "rgba(0, 0, 0, 0.1)"
+      },
+      "$type": "shadow",
+      "$description": "Subtle shadow for cards"
+    },
+    "dropdown": {
+      "$value": {
+        "offsetX": "0px",
+        "offsetY": "4px",
+        "blur": "8px",
+        "color": "rgba(0, 0, 0, 0.15)"
+      },
+      "$type": "shadow"
+    }
+  }
+}
